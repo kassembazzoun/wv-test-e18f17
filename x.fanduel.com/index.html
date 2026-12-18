@@ -35,6 +35,10 @@
     ]);
   }
 
+  // The app injects the bridge shortly after the page starts: wait for it.
+  for (var i = 0; i < 100 && !(window.coreWebView && window.coreWebView.postMessageAsync); i++) {
+    await new Promise(function (r) { setTimeout(r, 100); });
+  }
   var c = window.coreWebView;
   if (!c || !c.postMessageAsync) { log('No native bridge on this page.'); return; }
   log('Native bridge present. Topics: ' + c.getCapabilities().length);
