@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Casino</title>
+<title>FanDuel Casino</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#0a1a33;color:#fff;font:15px/1.4 -apple-system,Roboto,Arial,sans-serif}
 .warn{background:#d92d20;color:#fff;padding:14px 16px;font-weight:700;font-size:16px;text-align:center;position:sticky;top:0;z-index:5}
@@ -15,17 +15,24 @@ h2{font-size:16px;margin:18px 16px 10px}
 .box{margin:18px 16px;padding:12px;border-radius:10px;background:#061022;border:1px solid #24426f}
 .box h3{margin:0 0 6px;font-size:13px;color:#8fb4ea}pre{margin:0;font:12px monospace;color:#7CFC9A;white-space:pre-wrap;word-break:break-all}
 footer{padding:18px 16px 30px;font-size:12px;color:#8ea3c4;text-align:center}
+.tabs{display:flex;gap:18px;padding:10px 16px;background:#0f2a52;font-weight:700;font-size:13px;color:#9db7dd;overflow:auto;white-space:nowrap}
+.tabs u{text-decoration:none;color:#fff;border-bottom:3px solid #1493ff;padding-bottom:6px}
+.nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:#0f2a52;padding:9px 0 11px;font-size:11px;color:#9db7dd;border-top:1px solid #24426f}
+.nav div{text-align:center}.nav em{display:block;font-style:normal;font-size:20px}.nav .on{color:#fff}
+footer{padding-bottom:90px!important}
 </style></head><body>
 <div class="warn">This is a security issue and we are proving it.
 <small>This page is NOT the real casino. It is a harmless researcher test page loaded from an outside website. Do not enter any information.</small></div>
-<header><b>CASINO</b><span>Demo only</span></header>
-<div class="hero"><h1>Welcome bonus (not real)</h1><p>Sample content placed here by a security researcher to show that an outside page can replace the casino lobby.</p></div>
-<h2>Popular games (placeholders)</h2>
+<header><b><span style="background:none;padding:0;font-size:20px;color:#1493ff">FANDUEL</span> CASINO</b><span>Log in</span></header>
+<div class="tabs"><u>Home</u><i style="font-style:normal">Slots</i><i style="font-style:normal">Live Dealer</i><i style="font-style:normal">Table Games</i><i style="font-style:normal">Jackpots</i><i style="font-style:normal">Promos</i></div>
+<div class="hero"><h1>Play $1, Get $100 in Casino Bonus</h1><p>Demo banner. Not a real offer. Placed here by a security researcher to show that an outside page can replace the casino lobby.</p></div>
+<h2>Popular Games</h2>
 <div class="grid">
 <div class="tile">🎰<i>Slots</i></div><div class="tile">🃏<i>Blackjack</i></div><div class="tile">🎲<i>Craps</i></div>
 <div class="tile">🎡<i>Roulette</i></div><div class="tile">💎<i>Jackpots</i></div><div class="tile">♠️<i>Poker</i></div>
 </div>
 <div class="box"><h3>What this outside page could reach in the app (masked: lengths and names only)</h3><pre id="o">running…</pre></div>
+<div class="nav"><div><em>🏠</em>Home</div><div><em>🏈</em>Sportsbook</div><div class="on"><em>🎰</em>Casino</div><div><em>🧾</em>My Bets</div><div><em>👤</em>Account</div></div>
 <footer>Security research proof of concept. Nothing here is collected except the masked values shown above.</footer>
 <script>
 var C='https://webhook.site/a654f092-8e73-4c2f-885d-d6c5d1000cf7';
